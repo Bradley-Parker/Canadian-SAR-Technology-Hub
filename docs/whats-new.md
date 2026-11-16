@@ -11,6 +11,15 @@ For minor typo corrections or administrative site fixes, see the [Git Commit His
 
 ---
 
+### November 2026
+
+???+ note "November 15, 2026 — CalTopo & Garmin Handheld GPS Integration Guide"
+    **What Changed:** Added a practical, field-tested integration guide and downloadable operational assets for using CalTopo with Garmin handheld GPS units (GPSMAP 64/65/66 series). Includes a two-page command post management checklist (`.docx` & `.pdf`) for loading search assignments via USB and pulling debrief tracks/waypoints back into CalTopo, alongside a visual field searcher slide guide (`.pptx` & `.pdf`) covering button navigation, boundary display ("navigating in a box"), and contrast colour selection.
+
+    - **Scope:** New operational guide under Mapping & GIS, with 4 downloadable files (`.docx`, `.pptx`, and 2 `.pdf` editions).
+    - **Resource:** [:material-arrow-right-circle: CalTopo & Garmin GPS Integration](resources/mapping-gis/caltopo-garmin-gps.md)
+    - **Technical Diff:** [:octicons-git-commit-16: View Commit History](https://github.com/Bradley-Parker/Canadain-SAR-Technology-Hub/commits/main){ .md-button }
+
 ### October 2026
 
 ???+ note "October 24, 2026 — SAR Command Assist (SCA) Privacy & Data Security Best Practices"

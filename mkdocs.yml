@@ -70,6 +70,7 @@ nav:
           - resources/mapping-gis/index.md
           - CalTopo (SARTopo) Overview: resources/mapping-gis/caltopo.md
           - CalTopo Incident Map Template: resources/mapping-gis/caltopo-sar-incident-template.md
+          - CalTopo & Garmin GPS Integration: resources/mapping-gis/caltopo-garmin-gps.md
           - CalTopo Privacy Best Practices: resources/mapping-gis/caltopo-privacy-best-practices.md
           - Avenza Maps Overview: resources/mapping-gis/avenza.md
       - Communications:

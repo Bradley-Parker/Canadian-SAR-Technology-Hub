@@ -37,6 +37,14 @@ This section contains operational templates, workflows, and standards for search
 
     [:material-arrow-right: View Guide & Templates](caltopo-sar-incident-template.md)
 
+-   :material-crosshairs-gps:{ .lg .middle } **[CalTopo & Garmin GPS Integration](caltopo-garmin-gps.md)**
+
+    ---
+
+    Field-tested checklists and slide guides for loading search areas onto Garmin handheld GPS units via USB and pulling debrief tracks back into CalTopo.
+
+    [:material-arrow-right: View Integration Guide & Downloads](caltopo-garmin-gps.md)
+
 -   :material-shield-account:{ .lg .middle } **[CalTopo Privacy & Information Management](caltopo-privacy-best-practices.md)**
 
     ---
