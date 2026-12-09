@@ -84,6 +84,7 @@ nav:
       - Team Administration:
           - resources/team-administration/index.md
           - SAR Duty: resources/team-administration/sar-duty.md
+          - Free Static Websites: resources/team-administration/static-website-hosting.md
       - Field Hardware: resources/field-hardware/index.md
       - Training & Standards: resources/training-standards/index.md
       - Medical & Evacuation: resources/medical-evacuation/index.md

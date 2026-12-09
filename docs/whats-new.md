@@ -11,6 +11,15 @@ For minor typo corrections or administrative site fixes, see the [Git Commit His
 
 ---
 
+### December 2026
+
+???+ note "December 9, 2026 — Free Static Websites for SAR Teams (GitHub & Cloudflare Pages)"
+    **What Changed:** Added a plain-language guide under **Team Administration** showing how volunteer SAR teams can host fast, secure public websites for $0/month on **GitHub Pages** or **Cloudflare Pages** (paying only ~$15–$25/year for a domain name) instead of spending hundreds of dollars annually on WordPress or commercial site builders. Covers cost and security comparisons, free ways to handle donations (CanadaHelps, Zeffy) and recruitment forms (Google/Microsoft Forms), a side-by-side platform breakdown with official doc links, and using modern AI assistants to build and maintain the site.
+
+    - **Scope:** New resource guide under Team Administration.
+    - **Resource:** [:material-arrow-right-circle: Free Static Websites for SAR Teams](resources/team-administration/static-website-hosting.md)
+    - **Technical Diff:** [:octicons-git-commit-16: View Commit History](https://github.com/Bradley-Parker/Canadian-SAR-Technology-Hub/commits/main){ .md-button }
+
 ### November 2026
 
 ???+ note "November 15, 2026 — CalTopo & Garmin Handheld GPS Integration Guide"
