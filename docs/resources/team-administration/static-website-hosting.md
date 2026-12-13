@@ -9,7 +9,7 @@ tags:
   - "guide"
   - "free"
 maintainer: "Canadian SAR Technology Hub"
-date_updated: 2026-12-09
+date_updated: 2026-12-12
 ---
 
 # Free Static Websites for SAR Teams (GitHub & Cloudflare Pages)
@@ -25,7 +25,7 @@ Your public website does not need a live database or a monthly hosting bill. Usi
     - **Why traditional sites cost so much:** Tools like WordPress or paid website builders run live software and databases on a rented computer every time someone visits a page. You pay monthly for that rented server, plus extra time (or money) to update plugins so the site does not break or get hacked.
     - **What a static website is:** A static website is just a clean folder of pre-built web pages, photos, and text — like a printed pamphlet sitting ready on a counter. There is no database to crash and no admin login page on your site for attackers to target.
     - **What it costs:** **GitHub Pages** and **Cloudflare Pages** both host static websites for **$0 per month** and include the `https://` security padlock for free. Your team only pays roughly **$15 to $25 CAD a year** for your web address (for example, `yourteam.ca`).
-    - **Who can build it:** With modern AI assistants, any volunteer who is comfortable using a computer can ask an AI to build the pages and talk them through putting the site online — without hiring a web agency.
+    - **How you build and edit it:** Because static pages are just plain, standard files, you are **never locked into one tool**. Volunteers can edit HTML by hand, use a free offline visual editor on their computer, or use an AI assistant to quickly generate the initial pages in bulk — without hiring a web agency.
 
 ---
 
@@ -96,13 +96,13 @@ You do not need a complicated custom guide to turn either service on. Both compa
 
 ---
 
-## Building Your Site With an AI Assistant
+## Building and Editing Your Pages (By Hand, Visual Editors, or AI)
 
-In the past, teams paid for expensive website builders or hired a contractor because nobody on the roster wanted to write web code by hand. That barrier has largely disappeared. Today, any volunteer who is comfortable using a browser and managing files can open an AI assistant of their choice (such as ChatGPT, Claude, or Gemini), describe what their SAR team needs, and get clean, mobile-friendly static website files in minutes.
+**You are not restricted to AI tools** to build or keep up a static website. Because a static site is just a folder of plain, standard `.html` and `.css` text files that your team owns outright, volunteers can build and update them in whatever way fits their comfort level:
 
-You do not need to learn web design first. You can explain your team's pages in plain language — an overview of your response area, outdoor safety links, recruitment dates, and your donation link — ask the AI to keep the files simple and easy to read on a phone, and review the result right in your browser before putting it online.
-
-The same AI assistant can also act as a patient tutor when it is time to launch. If you get stuck buying a `.ca` domain, adding DNS records, or clicking through GitHub Pages or Cloudflare Pages settings, you can paste the screen wording into the chat and ask what to click next. When your board wants to update a photo or recruitment date six months later, an AI assistant can help make that edit cleanly in a few minutes.
+- **Editing HTML by Hand:** Static web pages are plain, readable text files. Anyone comfortable with basic HTML tags can open a page in a simple text editor, a free editor like **[Visual Studio Code](https://code.visualstudio.com/)** (which lets you preview changes side by side), or even directly inside GitHub in a web browser to fix a typo, change a phone number, or update recruitment dates by hand.
+- **Desktop Visual Editors ("Do tools like Dreamweaver still exist?"):** Yes — classic visual editors like Adobe Dreamweaver do still exist, though Dreamweaver is largely in maintenance mode behind a paid subscription. Today, free open-source desktop apps like **[Publii](https://getpublii.com/)** (available for Windows, Mac, and Linux) give volunteers a familiar word-processor-style screen offline on their own computer and export clean static pages straight to GitHub Pages or Cloudflare Pages — with no database or admin login running on your web server.
+- **Using AI to Speed Up Simple HTML in Volume:** What modern AI assistants (such as ChatGPT, Claude, or Gemini) actually do well is **speed up creating simple HTML in volume**. Instead of spending a whole weekend typing out page layouts, navigation menus, and phone-friendly styling from scratch, a volunteer can describe the pages the team needs in plain English and get clean, standard HTML files in minutes. That same AI chat can also talk a volunteer through buying a `.ca` domain or clicking through DNS settings if they get stuck. Once those standard files are built, your team is never tied to the AI — anyone can open and edit them by hand or in another editor anytime.
 
 ---
 
