@@ -32,7 +32,7 @@ If you notice outdated information, a broken link, or have an operational tip to
 
 ### 2. Submit a New Resource via GitHub Web
 If you want to add a new tool, procedure, or document:
-1. Navigate to the [GitHub Repository](https://github.com/Bradley-Parker/Canadain-SAR-Technology-Hub).
+1. Navigate to the [GitHub Repository](https://github.com/Bradley-Parker/Canadian-SAR-Technology-Hub).
 2. Browse to `docs/resources/<category>/`.
 3. Click **Add file** -> **Create new file**.
 4. Name your file with a descriptive, lowercase name ending in `.md` (for example: `caltopo-incident-template.md`).
@@ -43,7 +43,7 @@ If you want to add a new tool, procedure, or document:
 
 ### 3. Non-Technical Web Form (No Git Required)
 If you prefer not to touch Markdown or Git directly:
-1. Open a **[New Resource Submission Form](https://github.com/Bradley-Parker/Canadain-SAR-Technology-Hub/issues/new?template=new-resource.yml)**.
+1. Open a **[New Resource Submission Form](https://github.com/Bradley-Parker/Canadian-SAR-Technology-Hub/issues/new?template=new-resource.yml)**.
 2. Fill out the plain-English form fields (Title, Category, Province, Description, and drag-and-drop any attachments).
 3. Click **Submit new issue**. Community maintainers will review and format it for you.
 

@@ -90,7 +90,7 @@ To keep search managers and practitioners up-to-date with field-proven developme
   - Date header (e.g., `### YYYY-MM-DD` or monthly group).
   - Quick 1-2 sentence operational summary describing what changed and why it matters in the field.
   - Direct link to the updated article: `[:material-arrow-right-circle: Resource Name](path/to/resource.md)`.
-  - Link to git commit or PR diff: `[:octicons-git-compare-16: View Commit / Diff](https://github.com/Bradley-Parker/Canadain-SAR-Technology-Hub/commit/<sha>)` or `[:octicons-git-pull-request-16: PR #X](https://github.com/Bradley-Parker/Canadain-SAR-Technology-Hub/pull/X)`.
+  - Link to git commit or PR diff: `[:octicons-git-compare-16: View Commit / Diff](https://github.com/Bradley-Parker/Canadian-SAR-Technology-Hub/commit/<sha>)` or `[:octicons-git-pull-request-16: PR #X](https://github.com/Bradley-Parker/Canadian-SAR-Technology-Hub/pull/X)`.
 - **Frontmatter Maintenance**: Whenever an existing resource is updated, always bump its `date_updated: YYYY-MM-DD` frontmatter field.
 
 ### Frontmatter Standard

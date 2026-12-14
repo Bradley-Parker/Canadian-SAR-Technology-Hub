@@ -1,0 +1,13 @@
+{
+  // Cloudflare Workers Static Assets configuration for the Canadian SAR Technology Hub.
+  // No Worker script ("main") is defined — files in ./site are served directly from
+  // Cloudflare's static asset edge for free, unlimited requests.
+  "name": "canadian-sar-technology-hub",
+  "compatibility_date": "2026-12-13",
+  "assets": {
+    "directory": "./site",
+    "not_found_handling": "404-page"
+  },
+  // Required by `npx wrangler preview` to enable isolated branch and PR Preview URLs.
+  "previews": {}
+}

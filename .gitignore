@@ -17,9 +17,10 @@ _site/
 # Details at https://github.com/github/pages-gem/issues/768
 Gemfile.lock
 
-# MkDocs build directory
+# MkDocs & Wrangler build/cache directories
 site/
 .cache/
+.wrangler/
 
 # Python / virtual environment artifacts
 __pycache__/

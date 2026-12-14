@@ -1,9 +1,9 @@
 site_name: Canadian SAR Technology Hub
 site_description: A community-maintained directory of Canadian Ground Search and Rescue resources, technology, training materials, procedures, and reference content.
 site_author: Canadian GSAR Community
-site_url: https://bradley-parker.github.io/Canadain-SAR-Technology-Hub/
-repo_name: Bradley-Parker/Canadain-SAR-Technology-Hub
-repo_url: https://github.com/Bradley-Parker/Canadain-SAR-Technology-Hub
+site_url: !ENV [SITE_URL, "https://bradley-parker.github.io/Canadian-SAR-Technology-Hub/"]
+repo_name: Bradley-Parker/Canadian-SAR-Technology-Hub
+repo_url: https://github.com/Bradley-Parker/Canadian-SAR-Technology-Hub
 edit_uri: edit/main/docs/
 
 theme:
