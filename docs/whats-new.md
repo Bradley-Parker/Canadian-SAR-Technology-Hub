@@ -7,7 +7,7 @@ description: "A chronological log of major updates, new operational resources, a
 
 This log tracks new field-tested guides, workflow revisions, and significant updates across the Canadian SAR Technology Hub.
 
-For minor typo corrections or administrative site fixes, see the [Git Commit History](https://github.com/Bradley-Parker/Canadain-SAR-Technology-Hub/commits/main).
+For minor typo corrections or administrative site fixes, see the [Git Commit History](https://github.com/Bradley-Parker/Canadian-SAR-Technology-Hub/commits/main).
 
 ---
 
@@ -18,7 +18,7 @@ For minor typo corrections or administrative site fixes, see the [Git Commit His
 
     - **Scope:** New operational guide under Mapping & GIS, with 4 downloadable files (`.docx`, `.pptx`, and 2 `.pdf` editions).
     - **Resource:** [:material-arrow-right-circle: CalTopo & Garmin GPS Integration](resources/mapping-gis/caltopo-garmin-gps.md)
-    - **Technical Diff:** [:octicons-git-commit-16: View Commit History](https://github.com/Bradley-Parker/Canadain-SAR-Technology-Hub/commits/main){ .md-button }
+    - **Technical Diff:** [:octicons-git-commit-16: View Commit History](https://github.com/Bradley-Parker/Canadian-SAR-Technology-Hub/commits/main){ .md-button }
 
 ### October 2026
 
@@ -27,21 +27,21 @@ For minor typo corrections or administrative site fixes, see the [Git Commit His
 
     - **Scope:** New operational guide under Search Management.
     - **Resource:** [:material-arrow-right-circle: SAR Command Assist (SCA) Privacy & Data Security](resources/search-management/sar-command-assist-privacy-best-practices.md)
-    - **Technical Diff:** [:octicons-git-commit-16: View Commit History](https://github.com/Bradley-Parker/Canadain-SAR-Technology-Hub/commits/main){ .md-button }
+    - **Technical Diff:** [:octicons-git-commit-16: View Commit History](https://github.com/Bradley-Parker/Canadian-SAR-Technology-Hub/commits/main){ .md-button }
 
 ???+ note "October 24, 2026 — CalTopo (SARTopo) Overview"
     **What Changed:** Added a foundational primer on **CalTopo (SARTopo)** for Canadian Ground SAR teams and Search Managers. Clarifies that CalTopo and SARTopo are identical unified systems, highlights key Canadian mapping layers and SAR tools, details offline mobile and local stand-alone server deployment for zero-cell areas, and outlines preferred pricing for all-volunteer SAR societies.
 
     - **Scope:** New operational overview under Mapping & GIS.
     - **Resource:** [:material-arrow-right-circle: CalTopo (SARTopo) Overview](resources/mapping-gis/caltopo.md)
-    - **Technical Diff:** [:octicons-git-commit-16: View Commit History](https://github.com/Bradley-Parker/Canadain-SAR-Technology-Hub/commits/main){ .md-button }
+    - **Technical Diff:** [:octicons-git-commit-16: View Commit History](https://github.com/Bradley-Parker/Canadian-SAR-Technology-Hub/commits/main){ .md-button }
 
 ???+ note "October 24, 2026 — CalTopo Privacy & Information Management Best Practices"
     **What Changed:** Added a practical, field-tested best practice guide for managing personal privacy, clue identifiers, and map security settings in CalTopo (SARTopo). Synthesizes operational procedures from Canadian SAR teams and Police of Jurisdiction (POJ) partners, covering cross-border cloud hosting, alphanumeric clue naming, secret vs. private map sharing, and SAR Command Assist (SCA) synchronization considerations.
 
     - **Scope:** New operational guide under Mapping & GIS.
     - **Resource:** [:material-arrow-right-circle: CalTopo Privacy and Information Management](resources/mapping-gis/caltopo-privacy-best-practices.md)
-    - **Technical Diff:** [:octicons-git-commit-16: View Commit History](https://github.com/Bradley-Parker/Canadain-SAR-Technology-Hub/commits/main){ .md-button }
+    - **Technical Diff:** [:octicons-git-commit-16: View Commit History](https://github.com/Bradley-Parker/Canadian-SAR-Technology-Hub/commits/main){ .md-button }
 
 ???+ note "October 20, 2026 — Command Post Networking & GL.iNet Router Guides"
     **What Changed:** Added a comprehensive field networking suite under **Communications**, consisting of:
@@ -52,41 +52,41 @@ For minor typo corrections or administrative site fixes, see the [Git Commit His
     - **Resources:**
         - [:material-arrow-right-circle: Command Post Networking & Internet Guide](resources/communications/icp-networking-guide.md)
         - [:material-arrow-right-circle: GL.iNet Travel Routers for Command Posts](resources/communications/gl-inet-travel-routers.md)
-    - **Technical Diff:** [:octicons-git-commit-16: View Commit History](https://github.com/Bradley-Parker/Canadain-SAR-Technology-Hub/commits/main){ .md-button }
+    - **Technical Diff:** [:octicons-git-commit-16: View Commit History](https://github.com/Bradley-Parker/Canadian-SAR-Technology-Hub/commits/main){ .md-button }
 ???+ note "October 24, 2026 — Avenza Maps Overview"
     **What Changed:** Added a new resource page for Avenza Maps, an offline mapping app familiar to many agencies, providing downloadable maps and custom imports.
     
     - **Scope:** New operational overview under Mapping & GIS.
     - **Resource:** [:material-arrow-right-circle: Avenza Maps Overview](resources/mapping-gis/avenza.md)
-    - **Technical Diff:** [:octicons-git-commit-16: View Commit History](https://github.com/Bradley-Parker/Canadain-SAR-Technology-Hub/commits/main){ .md-button }
+    - **Technical Diff:** [:octicons-git-commit-16: View Commit History](https://github.com/Bradley-Parker/Canadian-SAR-Technology-Hub/commits/main){ .md-button }
 
 ???+ note "October 20, 2026 — SAR Command Assist"
     **What Changed:** Added a new resource guide for **SAR Command Assist (SAR Assist)** — a free Windows application that automates the full ICS paperwork stack during a live SAR task. Covers ICS forms, reflex tasking, IAP generation, remote Internet Sync collaboration, D4H member import, communications logging, and the My SAR Assist mobile barcode sign-in companion app.
 
     - **Scope:** New resource page under Search Management.
     - **Resource:** [:material-arrow-right-circle: SAR Command Assist — ICS Paperwork Made Faster](resources/search-management/sar-command-assist.md)
-    - **Technical Diff:** [:octicons-git-commit-16: View Commit History](https://github.com/Bradley-Parker/Canadain-SAR-Technology-Hub/commits/main){ .md-button }
+    - **Technical Diff:** [:octicons-git-commit-16: View Commit History](https://github.com/Bradley-Parker/Canadian-SAR-Technology-Hub/commits/main){ .md-button }
 
 ???+ note "October 19, 2026 — SAR Duty: D4H Administration Tool"
     **What Changed:** Added a new **Team Administration** resource category and a guide to SAR Duty — a free, open-source tool built by a BC SAR volunteer that automates tax credit letters (SRVTC), digital member ID cards, door attendance, and mileage tracking for teams using D4H.
 
     - **Scope:** New category (`Team Administration`) and new resource page for SAR Duty.
     - **Resource:** [:material-arrow-right-circle: SAR Duty — D4H Administration Tool](resources/team-administration/sar-duty.md)
-    - **Technical Diff:** [:octicons-git-commit-16: View Commit History](https://github.com/Bradley-Parker/Canadain-SAR-Technology-Hub/commits/main){ .md-button }
+    - **Technical Diff:** [:octicons-git-commit-16: View Commit History](https://github.com/Bradley-Parker/Canadian-SAR-Technology-Hub/commits/main){ .md-button }
 
 ???+ note "October 19, 2026 — CalTopo SAR Incident Map Template & Folder Standard"
     **What Changed:** Added standardized CalTopo (SARTopo) incident map template and folder hierarchy guidelines, downloadable Clean and Guided GeoJSON template assets, and deployment SOPs aligned with SAR Command Assist and BCSARA best practices.
 
     - **Scope:** New operational guide under Mapping & GIS, along with two independent downloadable GeoJSON assets (`caltopo-sar-template-clean.geojson` and `caltopo-sar-template-guided.geojson`).
     - **Resource:** [:material-arrow-right-circle: CalTopo Incident Map Template](resources/mapping-gis/caltopo-sar-incident-template.md)
-    - **Technical Diff:** [:octicons-git-commit-16: View Commit History](https://github.com/Bradley-Parker/Canadain-SAR-Technology-Hub/commits/main){ .md-button }
+    - **Technical Diff:** [:octicons-git-commit-16: View Commit History](https://github.com/Bradley-Parker/Canadian-SAR-Technology-Hub/commits/main){ .md-button }
 
 ???+ note "October 18, 2026 — Hub Launch & Foundational Guidelines"
     **What Changed:** Initial release of the Canadian SAR Technology Hub structure, editorial standards, taxonomy standards, and operational category directories.
 
     - **Scope:** Complete directory framework (Mapping & GIS, Communications, Search Management, Field Hardware, Training & Standards, Medical & Evacuation).
     - **Resource:** [:material-arrow-right-circle: Community Contribution Guide](contributing/index.md)
-    - **Technical Diff:** [:octicons-git-commit-16: Initial Commit](https://github.com/Bradley-Parker/Canadain-SAR-Technology-Hub/commits/main){ .md-button }
+    - **Technical Diff:** [:octicons-git-commit-16: Initial Commit](https://github.com/Bradley-Parker/Canadian-SAR-Technology-Hub/commits/main){ .md-button }
 
 ---
 

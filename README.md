@@ -71,7 +71,7 @@ Anyone with a good idea, tool, or template is welcome to contribute!
 3. Click **Commit changes** to automatically open a Pull Request.
 
 ### Method 2: GitHub Issue Form (No Git Required)
-If you prefer not to touch Markdown, open a **[New Resource Submission Issue](https://github.com/Bradley-Parker/Canadain-SAR-Technology-Hub/issues/new?template=new-resource.yml)**. Fill in the form fields and drag-and-drop any files or screenshots; maintainers will format it for you.
+If you prefer not to touch Markdown, open a **[New Resource Submission Issue](https://github.com/Bradley-Parker/Canadian-SAR-Technology-Hub/issues/new?template=new-resource.yml)**. Fill in the form fields and drag-and-drop any files or screenshots; maintainers will format it for you.
 
 ### Method 3: Pull Request with Template
 1. Create a new `.md` file inside the appropriate `docs/resources/<category>/` directory.
