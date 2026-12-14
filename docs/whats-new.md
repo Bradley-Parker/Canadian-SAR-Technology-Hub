@@ -20,6 +20,17 @@ For minor typo corrections or administrative site fixes, see the [Git Commit His
     - **Resource:** [:material-arrow-right-circle: SAR Hall Security Cameras: Local-First NVR Guide](resources/team-administration/hall-security-local-nvr.md)
     - **Technical Diff:** [:octicons-git-commit-16: View Commit History](https://github.com/Bradley-Parker/Canadian-SAR-Technology-Hub/commits/main){ .md-button }
 
+???+ note "December 13, 2026 — Offline Desktop Office Suites & Nonprofit Cloud Grants"
+    **What Changed:** Added two companion guides under **Team Administration** to help Canadian SAR teams navigate software budgets and offline command post readiness:
+    1. **Offline Desktop Office Suites (OnlyOffice & LibreOffice)**: Compares free, local desktop alternatives (OnlyOffice Desktop Editors, LibreOffice, and why to skip Apache OpenOffice) for editing `.docx`, `.xlsx`, and `.pptx` files in command posts with slow or no internet, plus one-time perpetual Microsoft Office licensing via TechSoup Canada.
+    2. **Microsoft 365 & Google Workspace Grants for SAR Nonprofits**: Explains Canadian eligibility (CRA-registered charities vs. incorporated non-profit societies), Microsoft's recent grant changes ending free desktop apps, and practical ways to cover offline command laptops.
+
+    - **Scope:** 2 new operational guides under Team Administration.
+    - **Resources:**
+        - [:material-arrow-right-circle: Offline Desktop Office Suites: OnlyOffice & LibreOffice](resources/team-administration/offline-desktop-office-suites.md)
+        - [:material-arrow-right-circle: Microsoft 365 & Google Workspace Grants for SAR Nonprofits](resources/team-administration/nonprofit-cloud-suites.md)
+    - **Technical Diff:** [:octicons-git-commit-16: View Commit History](https://github.com/Bradley-Parker/Canadian-SAR-Technology-Hub/commits/main){ .md-button }
+
 ### November 2026
 
 ???+ note "November 15, 2026 — CalTopo & Garmin Handheld GPS Integration Guide"
