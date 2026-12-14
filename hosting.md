@@ -46,7 +46,6 @@ Once your custom domain is ready on Cloudflare:
 3. **Turn off GitHub Pages (when you no longer want `github.io` live):**
    - In GitHub, go to **Settings → Pages** and under **Build and deployment → Source**, switch from **GitHub Actions** to **Deploy from a branch → None** (or click **Unpublish site** under the active deployment menu).
    - Remove or disable `.github/workflows/deploy.yml` so GitHub Actions stops running Pages deployments on `main`.
-   - *(Optional)* Simplify `.github/workflows/validate-pr.yml` to just run `mkdocs build --strict` without uploading the `.zip` artifact or posting the artifact comment, since Cloudflare Workers Builds will post live PR preview links.
 
 ---
 
