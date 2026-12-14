@@ -16,6 +16,7 @@ This section covers tools and workflows that help reduce that burden, so admins 
 - **D4H Integration Tools**: Software that extends or automates what D4H already tracks for your team.
 - **Member Records & Compliance**: Tax credit documentation, ID cards, and attendance records.
 - **Reimbursement & Mileage Tracking**: Tools that help calculate and document member expenses.
+- **Public Team Websites**: Low-cost, low-maintenance approaches for hosting public SAR team sites, donation links, and recruitment forms.
 
 ---
 
@@ -30,5 +31,13 @@ This section covers tools and workflows that help reduce that burden, so admins 
     A free, open-source layer on top of D4H that automates tax credit letters, digital ID cards, door attendance, and more — built by a BC SAR volunteer, for SAR teams.
 
     [:material-arrow-right: View Resource](sar-duty.md){ .md-button .md-button--primary }
+
+-   :material-web:{ .lg .middle } **Free Static Websites for SAR Teams**
+
+    ---
+
+    How to host a fast, secure public SAR team website for $0/month using GitHub Pages or Cloudflare Pages instead of paying hundreds a year for WordPress or commercial site builders.
+
+    [:material-arrow-right: View Resource](static-website-hosting.md){ .md-button .md-button--primary }
 
 </div>
