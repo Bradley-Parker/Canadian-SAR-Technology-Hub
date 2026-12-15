@@ -186,10 +186,13 @@ If your team's board or tech volunteers want to dig deeper before buying, these 
 
 ### For Non-Technical Committee Members & DIY Shoppers (The Hook Up)
 
-- **[Ultimate Network Video Recorder Comparison: Finding the Best NVR](https://www.youtube.com/watch?v=awQgyKJFYZo)** *(also available as a [written summary](https://www.thesmarthomehookup.com/ultimate-network-video-recorder-nvr-comparison-reolink-annke-synology-surveillance-station-unifi-protect-blue-iris-ring-alarm-lorex-frigate/))* — *The Hook Up*
+- **[Ultimate Network Video Recorder Comparison: Finding the Best NVR](https://www.youtube.com/watch?v=awQgyKJFYZo)** *(Sep 2022 — also available as a [written summary](https://www.thesmarthomehookup.com/ultimate-network-video-recorder-nvr-comparison-reolink-annke-synology-surveillance-station-unifi-protect-blue-iris-ring-alarm-lorex-frigate/))* — *The Hook Up*
   - **What it covers:** A practical, side-by-side comparison of Reolink, UniFi Protect, Synology Surveillance Station, Blue Iris, Frigate, and consumer cloud systems — weighing cost, ease of use, and everyday reliability.
-  - **Best for:** Board members and volunteers who want a plain-English overview of why dedicated local NVRs beat both cloud subscriptions and DIY PC setups.
-- **[Testing EVERY Reolink Wired Security Camera (Reolink PoE Tier List)](https://www.thesmarthomehookup.com/reolink-poe-tier-list-testing-every-reolink-wired-security-camera/)** — *The Hook Up*
+  - **Best for:** Board members and volunteers who want a plain-English overview of why dedicated local NVRs beat both cloud subscriptions and DIY PC setups. *(Note: Because this was filmed in 2022, UniFi's camera pricing, starter kits, and feature set have improved significantly since then — pair this with his 2026 UniFi update below.)*
+- **[UniFi Protect 7.3 + ONVIF Cameras… Is It Finally Time?](https://www.youtube.com/watch?v=Z6eFlU4sllI)** *(Oct 2026 — also available as a [written summary](https://www.thesmarthomehookup.com/unifi-protect-7-3-onvif-cameras-is-it-finally-time/))* — *The Hook Up*
+  - **What it covers:** An up-to-date look at UniFi Protect's current hardware, software features, and third-party ONVIF camera support, including why it remains his top all-around recommendation compared to Reolink (cheaper, fewer features) and Frigate (powerful, much harder to maintain).
+  - **Best for:** Anyone who watched the 2022 NVR comparison and wants the current picture of UniFi Protect.
+- **[Testing EVERY Reolink Wired Security Camera (Reolink PoE Tier List)](https://www.thesmarthomehookup.com/reolink-poe-tier-list-testing-every-reolink-wired-security-camera/)** *(Aug 2024)* — *The Hook Up*
   - **What it covers:** An unsponsored, hands-on test of Reolink's wired PoE cameras and NVR setup, including daytime vs. night-time clarity and how to pair wide-angle overview cameras with focused entry-point cameras.
   - **Best for:** Budget-conscious teams considering Reolink as an affordable wired alternative.
 
