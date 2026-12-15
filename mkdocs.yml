@@ -84,6 +84,7 @@ nav:
       - Team Administration:
           - resources/team-administration/index.md
           - SAR Duty: resources/team-administration/sar-duty.md
+          - SAR Hall Security Cameras (Local-First NVR): resources/team-administration/hall-security-local-nvr.md
       - Field Hardware: resources/field-hardware/index.md
       - Training & Standards: resources/training-standards/index.md
       - Medical & Evacuation: resources/medical-evacuation/index.md

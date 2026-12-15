@@ -20,6 +20,7 @@ Every resource belongs to one of these primary categories:
 | **Field Hardware** | RPAS/drones, night vision, forward-looking infrared (FLIR), trackers, power systems. |
 | **Training & Standards** | Provincial SAR standards, CSA Z1620, operational checklists, training drills. |
 | **Medical & Evacuation** | Wilderness first aid, hypothermia protocols, stretcher packaging, evacuation rigs. |
+| **Team Administration** | Member records, D4H admin tools, tax credit letters, attendance tracking, and hall security. |
 
 ---
 

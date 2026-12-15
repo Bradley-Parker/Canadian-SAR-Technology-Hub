@@ -53,6 +53,12 @@ All content is compiled from the real-world experiences of active searchers, inc
 
     Wilderness hypothermia protocols, patient packaging standards, and extrication references.
 
+-   :material-clipboard-account:{ .lg .middle } __[Team Administration](resources/team-administration/index.md)__
+
+    ---
+
+    Member records, D4H admin tools, tax credit letters, and hall security setups.
+
 </div>
 
 ---

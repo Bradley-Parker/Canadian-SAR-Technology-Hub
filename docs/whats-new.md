@@ -11,6 +11,15 @@ For minor typo corrections or administrative site fixes, see the [Git Commit His
 
 ---
 
+### December 2026
+
+???+ note "December 15, 2026 — SAR Hall Security Cameras: Local-First NVR Guide"
+    **What Changed:** Added a practical guide under **Team Administration** for SAR halls and volunteer non-profits looking to protect their buildings and gear without paying ongoing cloud camera subscriptions. Covers wired PoE systems, battery backup (UPS), comparing UniFi Protect, Synology Surveillance Station, and Reolink (and why to skip Blue Iris/Frigate for volunteer halls), 30-day continuous recording, off-site event archiving, solid copper Cat5e cabling tips, a ~$1,500–$2,000 CAD sample bill of materials, and curated walkthrough videos from Lawrence Systems and The Hook Up.
+
+    - **Scope:** New operational guide under Team Administration.
+    - **Resource:** [:material-arrow-right-circle: SAR Hall Security Cameras: Local-First NVR Guide](resources/team-administration/hall-security-local-nvr.md)
+    - **Technical Diff:** [:octicons-git-commit-16: View Commit History](https://github.com/Bradley-Parker/Canadian-SAR-Technology-Hub/commits/main){ .md-button }
+
 ### November 2026
 
 ???+ note "November 15, 2026 — CalTopo & Garmin Handheld GPS Integration Guide"
