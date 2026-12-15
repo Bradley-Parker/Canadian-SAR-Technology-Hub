@@ -17,6 +17,8 @@ This section covers tools and workflows that help reduce that burden, so admins 
 - **Member Records & Compliance**: Tax credit documentation, ID cards, and attendance records.
 - **Reimbursement & Mileage Tracking**: Tools that help calculate and document member expenses.
 - **Hall & Facility Security**: Subscription-free, local-first camera and NVR setups to protect SAR halls and rescue gear.
+- **Nonprofit Software & Cloud Suites**: Donated email, video meeting, and shared drive programs (Microsoft 365 and Google Workspace) for Canadian charities and SAR societies.
+- **Offline Office & Command Laptop Tools**: Free local desktop editors (OnlyOffice, LibreOffice) and perpetual licensing options for computers working without internet.
 
 ---
 
@@ -39,5 +41,21 @@ This section covers tools and workflows that help reduce that burden, so admins 
     How to build a wired, subscription-free security camera system for your SAR hall with local 24/7 recording, battery backup, and off-site event archiving.
 
     [:material-arrow-right: View Resource](hall-security-local-nvr.md){ .md-button .md-button--primary }
+
+-   :material-laptop-off:{ .lg .middle } **Offline Desktop Office Suites: OnlyOffice & LibreOffice**
+
+    ---
+
+    Free, local desktop alternatives to Microsoft Word, Excel, and PowerPoint for SAR command posts working with slow or no internet — plus one-time perpetual licensing options.
+
+    [:material-arrow-right: View Guide](offline-desktop-office-suites.md){ .md-button }
+
+-   :material-cloud-check-outline:{ .lg .middle } **Microsoft 365 & Google Workspace Nonprofit Grants**
+
+    ---
+
+    Plain-language comparison of donated cloud suites for Canadian SAR charities and non-profit societies, recent Microsoft grant changes, and how to cover offline gaps.
+
+    [:material-arrow-right: View Guide](nonprofit-cloud-suites.md){ .md-button }
 
 </div>

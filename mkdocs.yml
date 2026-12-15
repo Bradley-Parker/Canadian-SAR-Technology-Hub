@@ -85,6 +85,8 @@ nav:
           - resources/team-administration/index.md
           - SAR Duty: resources/team-administration/sar-duty.md
           - SAR Hall Security Cameras (Local-First NVR): resources/team-administration/hall-security-local-nvr.md
+          - Offline Desktop Office Suites: resources/team-administration/offline-desktop-office-suites.md
+          - Microsoft & Google Nonprofit Suites: resources/team-administration/nonprofit-cloud-suites.md
       - Field Hardware: resources/field-hardware/index.md
       - Training & Standards: resources/training-standards/index.md
       - Medical & Evacuation: resources/medical-evacuation/index.md
