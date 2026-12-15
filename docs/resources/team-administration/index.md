@@ -16,6 +16,7 @@ This section covers tools and workflows that help reduce that burden, so admins 
 - **D4H Integration Tools**: Software that extends or automates what D4H already tracks for your team.
 - **Member Records & Compliance**: Tax credit documentation, ID cards, and attendance records.
 - **Reimbursement & Mileage Tracking**: Tools that help calculate and document member expenses.
+- **Hall & Facility Security**: Subscription-free, local-first camera and NVR setups to protect SAR halls and rescue gear.
 
 ---
 
@@ -30,5 +31,13 @@ This section covers tools and workflows that help reduce that burden, so admins 
     A free, open-source layer on top of D4H that automates tax credit letters, digital ID cards, door attendance, and more — built by a BC SAR volunteer, for SAR teams.
 
     [:material-arrow-right: View Resource](sar-duty.md){ .md-button .md-button--primary }
+
+-   :material-cctv:{ .lg .middle } **SAR Hall Security Cameras (Local-First NVR)**
+
+    ---
+
+    How to build a wired, subscription-free security camera system for your SAR hall with local 24/7 recording, battery backup, and off-site event archiving.
+
+    [:material-arrow-right: View Resource](hall-security-local-nvr.md){ .md-button .md-button--primary }
 
 </div>
