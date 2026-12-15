@@ -6,11 +6,10 @@ jurisdiction:
   - "National"
 tags:
   - "team-admin"
-  - "search-manager"
   - "overview"
-  - "offline-first"
+  - "open-source"
 maintainer: "Canadian SAR Technology Hub"
-date_updated: 2026-12-13
+date_updated: 2026-12-15
 ---
 
 # Offline Desktop Office Suites: OnlyOffice & LibreOffice
@@ -47,6 +46,8 @@ If your team shares Incident Command System (ICS) forms, sign-in sheets, or brie
 - **Built-in PDF tool:** Includes a fast viewer and basic form filler for PDFs alongside documents, spreadsheets, and slides.
 - **Honest limits:** Starts up slightly slower on very old, low-memory laptops than LibreOffice, and it does not include a database tool like Microsoft Access.
 
+*Good to know: you may also see **EuroOffice** in the wild. It is a European fork of OnlyOffice and looks and works much the same.*
+
 ---
 
 ### 2. LibreOffice — Best Lightweight, All-Around Open-Source Suite
@@ -56,6 +57,16 @@ If your team shares Incident Command System (ICS) forms, sign-in sheets, or brie
 - **Where to get it:** Download the installer for Windows, Mac, or Linux from [libreoffice.org/download](https://www.libreoffice.org/download/).
 - **Why it works well in a command post:** LibreOffice runs smoothly even on older donated laptops with modest memory. Its spreadsheet program (**Calc**) handles huge CSV exports from D4H, GPS waypoint tables, and equipment inventories without slowing down, and every app includes a reliable one-click **Export Directly as PDF** button.
 - **Honest limits & one important setup step:** By default, LibreOffice saves files in OpenDocument format (`.odt`, `.ods`, `.odp`). Many partner agencies do not expect `.odt` files, and complex Word form tables or Visual Basic (VBA) Excel macros can shift slightly when opened.
+
+!!! tip "Switch LibreOffice to the Top Ribbon Layout"
+    LibreOffice opens with classic menus and toolbars. If your volunteers are used to Microsoft Word, switch to the tabbed ribbon so the buttons sit in the familiar places:
+
+    1. Open **Writer** (the Word-style program) and click **View** > **User Interface** in the top menu.
+    2. Choose **Tabbed**. The menu bar changes to a row of tabs like **Home**, **Insert**, and **Layout**.
+    3. To use the same layout in every program, click **Apply to All**. Otherwise, repeat the steps in **Calc** (spreadsheets) and **Impress** (slides).
+    4. If you do not see a **Tabbed** choice, update to a recent version of LibreOffice.
+
+    Do this once on each laptop before the callout so nobody is hunting for buttons at 3:00 AM.
 
 !!! tip "Set LibreOffice to Save Microsoft Formats by Default"
     Before putting a LibreOffice laptop in the command trailer, change the default save format once so every team file works cleanly with partners:
@@ -91,6 +102,18 @@ For full details on free donated Microsoft 365 and Google Workspace accounts—p
 
 ---
 
+## Skip the Retyping: Use SAR Command Assist for Forms and Logs
+
+A word processor or spreadsheet is a good tool for a one-off letter or a gear list. It is a slow way to fill in the same task details on a dozen ICS forms. If you find yourself retyping the subject name, task number, or safety plan into Word and Excel files, try [SAR Command Assist](../search-management/sar-command-assist.md) first.
+
+SAR Command Assist is a free Windows app that works without a browser. Type the details once and it fills in the ICS forms, briefing sheets, and Incident Action Plan for you. It also keeps the communications log and handles member sign-in, which many teams otherwise track in a hand-built spreadsheet.
+
+- Use **SAR Command Assist** for ICS forms, tasking, the IAP, and the comms log.
+- Use **OnlyOffice or LibreOffice** for everything else: letters, budgets, gear lists, training sheets, and files from partner agencies.
+- Read the [SAR Command Assist Privacy & Data Security](../search-management/sar-command-assist-privacy-best-practices.md) guide before you store or share incident files.
+
+---
+
 ## How to Set Up Team & Command Post Laptops
 
 ### Workflow 1: The $0 Hybrid Setup (Browser at Home, Free Desktop Suite in the Trailer)
@@ -118,6 +141,7 @@ If your team relies on macro-heavy spreadsheets or Access databases on one main 
 - **Test before the callout:** After installing OnlyOffice or LibreOffice, open your team's real ICS forms and print a test page over your command post Wi-Fi before putting the laptop back in the truck.
 - **Turn off automatic update downloads:** Check the program's update settings and disable background automatic downloads so a metered phone hotspot or Starlink dish does not burn data updating software during a mission.
 - **Save finished records as PDF:** Before emailing an Incident Action Plan (IAP) or copying files to a police USB drive, export a `.pdf` copy. A PDF locks your tables, fonts, and page breaks in place no matter what program the recipient uses.
+- **Do not retype what SAR Command Assist already does:** Let [SAR Command Assist](../search-management/sar-command-assist.md) create the ICS forms and logs, and save your office suite for the paperwork it does not cover.
 - **Avoid fancy macros in shared team forms:** Keep shared team templates simple—plain `.docx`, `.xlsx`, and fillable `.pdf` files open reliably across Windows, Mac, browser apps, OnlyOffice, and LibreOffice alike.
 
 ---

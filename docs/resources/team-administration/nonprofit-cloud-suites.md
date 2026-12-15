@@ -1,15 +1,14 @@
 ---
 title: "Microsoft 365 & Google Workspace Grants for SAR Nonprofits"
-description: "A practical guide for Canadian SAR charities and non-profit societies comparing free donated Microsoft 365 and Google Workspace plans, eligibility rules, and offline gaps."
+description: "A practical guide for Canadian SAR charities and non-profit societies comparing donated Microsoft 365 and Google Workspace plans, eligibility rules, and offline gaps."
 category: "Team Administration"
 jurisdiction:
   - "National"
 tags:
   - "team-admin"
   - "guide"
-  - "free"
 maintainer: "Canadian SAR Technology Hub"
-date_updated: 2026-12-13
+date_updated: 2026-12-15
 ---
 
 # Microsoft 365 & Google Workspace Grants for SAR Nonprofits
@@ -34,61 +33,77 @@ Canadian Ground SAR teams are set up under two different legal structures, and t
 
 ---
 
-## Side-by-Side Comparison: Free Donated Cloud Plans
+## Side-by-Side Comparison: Donated Cloud Plans
 
-Both programs give eligible teams professional tools at **$0 per user per month**. Your only regular cost is registering and renewing your team's web domain (typically $15 to $25 CAD per year for a `.ca` address).
+Both programs give eligible teams professional email, meetings, and file storage at **$0 per user per month**. Your only regular cost is registering and renewing your team's web domain (typically $15 to $25 CAD per year for a `.ca` address).
 
 | Feature | Microsoft 365 Business Basic *(Grant)* | Google Workspace for Nonprofits *(Grant)* |
 | :--- | :--- | :--- |
 | **Monthly License Cost** | **$0** (donated grant) | **$0** (donated grant) |
-| **Free Seat Limit** | Up to **300 users** *(grant seats apply to paid staff and unpaid executive leaders; general volunteer discounts apply separately)* | Up to **2,000 users** *(easily covers an entire team roster)* |
+| **Free Seat Limit** | Up to **300 users** *(grant seats apply to paid staff and unpaid executive leaders; discounted licenses are available for other staff and volunteers)* | Up to **2,000 users** *(discounted paid tiers are also available)* |
 | **Team Email & Calendar** | Outlook / Exchange (`@yourteamsar.ca`) | Gmail & Google Calendar (`@yourteamsar.ca`) |
 | **Video Meetings** | Microsoft Teams | Google Meet |
 | **Shared Team File Storage** | SharePoint & OneDrive (1 TB per user) | Google Shared Drives & Google Drive (shared pool) |
-| **Document Editing Included Free** | **Web browser & mobile apps only** (Word, Excel, PowerPoint on the web) | **Web browser & mobile apps only** (Docs, Sheets, Slides) |
-| **Offline Local Desktop Apps Included Free?** | **No** *(retired from free grant)* | **No** |
+| **Document Editing Included Free** | **Web browser & mobile apps** (Word, Excel, PowerPoint on the web) | **Web browser & mobile apps** (Docs, Sheets, Slides) |
+| **Full Desktop Office Apps Included Free?** | **No** *(desktop apps need a paid or discounted plan)* | **No** *(Google's apps are browser-based)* |
+| **Who Can Qualify** | CRA registered charities and qualified donees | CRA registered charities and many verified non-profit societies |
 
 ---
 
-## Understanding Microsoft's Nonprofit Grant Changes
+## Microsoft 365 for Nonprofits
 
-Starting July 1, 2025 (taking effect at each organization's next annual renewal), Microsoft ended free donated grants for **Microsoft 365 Business Premium** and **Office 365 E1**. That change caught many SAR teams off guard because Business Premium previously included downloadable desktop Word, Excel, and PowerPoint for up to 10 users at no cost.
+Starting July 1, 2025 (taking effect at each organization's next annual renewal), Microsoft ended free donated grants for **Microsoft 365 Business Premium** and **Office 365 E1**. Business Premium previously included downloadable desktop Word, Excel, and PowerPoint, so some teams lost those apps.
 
-### What Still Works for Free
+### What Is Included in the Free Grant
 
-**Microsoft 365 Business Basic remains free** for up to 300 users for eligible charities. You keep:
+**Microsoft 365 Business Basic** remains free for up to 300 granted licenses for eligible charities. You keep:
 
 - Custom-domain Exchange email and shared mailboxes (like `dispatch@` or `training@`).
 - Microsoft Teams meetings and chat.
 - SharePoint team sites and OneDrive file storage.
-- **Browser-based Word, Excel, and PowerPoint.**
+- Browser-based Word, Excel, and PowerPoint.
 
-For day-to-day work at home or in the hall with a solid internet connection, the browser versions handle most documents, agendas, and spreadsheets cleanly without costing a dime.
+### A Good Fit When
 
-### Three Practical Ways to Handle the Offline Desktop Gap
+- Your team is a CRA registered charity.
+- Your members or partner agencies already work in Word, Excel, and PowerPoint files.
+- You want an upgrade path to discounted desktop apps for a few people (for example, **Business Standard** at a nonprofit rate).
 
-When Microsoft 365 Business Basic loses internet at an Incident Command Post (ICP)—or you need to open a local file off a USB stick—you have three straightforward options:
+### Watch-Outs
 
-1. **Install free offline suites on command laptops ($0/month):** Put **OnlyOffice Desktop Editors** or **LibreOffice** on every trailer and go-kit laptop. Members keep using browser Microsoft 365 at home and use the free local desktop app offline in the field. See [Offline Desktop Office Suites: OnlyOffice & LibreOffice](offline-desktop-office-suites.md) for side-by-side advice.
-2. **Buy one-time perpetual Microsoft Office licenses for dedicated command PCs:** Eligible charities can purchase heavily discounted, one-time **Office Standard / LTSC** licenses through **[TechSoup Canada](https://www.techsoup.ca/)** (typically 60% to 75% off commercial prices). You pay once per machine, never need a volunteer to sign in during a callout, and never risk a lapsed subscription locking out Word or Excel.
-3. **Pay discounted nonprofit rates only for the seats that need desktop Office:** Microsoft still sells discounted nonprofit subscriptions—such as **Business Standard** or **Business Premium**—at steep discounts (roughly 75% off commercial rates). A team can pay for 2 or 3 seats for executive officers or a treasurer while keeping everyone else on free Business Basic.
+- The free grant does not include installed desktop apps.
+- Grant seats cover staff and executive leaders, so a large volunteer roster may need discounted paid licenses.
+- Societies without CRA charity status generally do not qualify.
 
 ---
 
-## Google Workspace for Nonprofits: Strengths & Field Watch-Outs
+## Google Workspace for Nonprofits
 
-For teams that are incorporated provincial or federal non-profit societies without CRA charity status, **Google for Nonprofits** is often the single best free option available.
+### What Is Included in the Free Grant
 
-### Where Google Shines for SAR Teams
+Google Workspace for Nonprofits includes custom-domain Gmail, Google Calendar, Meet video meetings, Drive storage, and browser-based Docs, Sheets, and Slides.
 
-- **Broader Canadian eligibility:** Accepts registered charities and many verified provincial or federal non-profit societies.
-- **Generous user count:** Up to 2,000 free accounts means every ground searcher, manager, and trainee can have an official team email address rather than sharing logins or using personal Gmail accounts.
-- **Shared Drives keep files safe:** Files saved in a **Google Shared Drive** belong to the SAR organization—not the person who uploaded them—so documents stay put when volunteers move away.
+### A Good Fit When
 
-### Field Watch-Outs for Command Posts
+- Your team is an incorporated non-profit society without CRA charity status, which Google may still verify.
+- You want a larger free seat limit (up to 2,000 users) so every member can have a team email address.
+- Your members prefer real-time editing in the browser.
 
-- **Browser "Offline Mode" is fragile on shared laptops:** Google Docs and Sheets can cache files in Chrome for offline editing, but that cache is tied to an individual browser profile signed in ahead of time. On a shared command trailer laptop used by rotating search managers, browser offline caching often fails when you need it most.
-- **Opening local `.docx` and `.xlsx` files without internet:** If a police liaison hands you a Word form or Excel roster on a USB drive in a zero-cell valley, you cannot upload it to Google Docs offline. Pair Google Workspace with a free local editor like **[OnlyOffice or LibreOffice](offline-desktop-office-suites.md)** on every field computer.
+### Watch-Outs
+
+- Google's apps are browser-based, and there is no installed desktop version.
+- Opening Word or Excel files can change their layout when converted to Google formats.
+- Offline editing in Chrome depends on setting it up ahead of time on a signed-in browser profile.
+
+---
+
+## Filling the Offline Desktop Gap (Either Platform)
+
+Both platforms depend on the internet for their free apps. When you lose connection at an Incident Command Post (ICP), or need to open a Word or Excel file from a USB stick, you have three practical options:
+
+1. **Install free offline suites on command laptops ($0/month):** Put **OnlyOffice Desktop Editors** or **LibreOffice** on every trailer and go-kit laptop. Members keep using their browser suite at home and use the free local app in the field. See [Offline Desktop Office Suites: OnlyOffice & LibreOffice](offline-desktop-office-suites.md) for side-by-side advice.
+2. **Buy one-time perpetual Microsoft Office licenses for dedicated command PCs:** Eligible charities can purchase discounted, one-time **Office Standard / LTSC** licenses through **[TechSoup Canada](https://www.techsoup.ca/)** (typically 60% to 75% off commercial prices). You pay once per machine and no volunteer has to sign in during a callout. This works with either cloud platform.
+3. **Pay discounted rates only for the seats that need desktop apps:** Microsoft sells discounted nonprofit subscriptions such as **Business Standard**. A team can pay for a few seats for officers or a treasurer and keep everyone else on a free plan.
 
 ---
 
