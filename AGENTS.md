@@ -114,6 +114,12 @@ date_updated: YYYY-MM-DD
 - Store downloadable operational files in `docs/assets/files/` (`geo/`, `forms/`, `configs/`).
 - Do not check build artifacts or auto-generated directories (`site/`, `.cache/`, `venv/`) into git.
 
+### Diagrams & Visuals
+- **Do not use Mermaid (```` ```mermaid ````) code blocks.** Mermaid is intentionally disabled in `mkdocs.yml` to avoid loading unpinned third-party CDN JavaScript (`unpkg.com`), keep pages working offline and behind strict agency firewalls, and avoid ongoing JavaScript maintenance.
+- Standardize on **editable draw.io PNGs (`*.drawio.png`)** saved in `docs/assets/images/` using lowercase, hyphenated filenames (for example, `icp-offline-lan.drawio.png`).
+- Always export with **"Include a copy of my diagram"** enabled (embedding the `<mxfile>` XML in the PNG `tEXt` chunk before `IDAT` so the image and editable source never drift), at **2× zoom** (`200%`), on a **solid light background (`#FFFFFF`)** with a subtle border so diagrams stay readable in both light and dark modes.
+- Embed diagrams with descriptive Markdown `alt` text (`![Descriptive summary](../../assets/images/example.drawio.png)`). Never run PNG optimizers or metadata strippers that remove `tEXt` chunks.
+
 ---
 
 ## 5. Environment & Tooling Guidelines (for AI Agents & Automation)

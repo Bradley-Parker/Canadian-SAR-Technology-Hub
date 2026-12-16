@@ -98,6 +98,22 @@ Non-markdown attachments are organized by domain under `docs/assets/files/`:
 [Download Incident Form (.docx)](../../assets/files/forms/incident-briefing.docx){ .md-button .md-button--primary }
 ```
 
+### Diagrams & Images (`docs/assets/images/`)
+
+- **No Mermaid Code Blocks**: Do not use ```` ```mermaid ```` fences in Markdown pages. Mermaid rendering in Material for MkDocs relies on loading an unpinned third-party script from `unpkg.com` at runtime, which adds external network/firewall failure points and ongoing bundle maintenance.
+- **Editable `.drawio.png` Standard**: Store all diagrams in `docs/assets/images/` using lowercase, hyphenated `.drawio.png` filenames (for example, `icp-offline-lan.drawio.png`). Because draw.io embeds the `<mxfile>` XML directly in the PNG `tEXt` chunk, any contributor can download the image from the live site or repository, drop it into [app.diagrams.net](https://app.diagrams.net) or VS Code's Draw.io extension, edit it visually, and re-export without separate source files drifting out of sync.
+- **Export Settings**: In draw.io, choose **File → Export as → PNG...** with:
+    - **Include a copy of my diagram** checked (keeps the embedded `<mxfile>` XML intact).
+    - **Zoom:** `200%` (2× scale for sharp rendering on high-DPI and mobile screens).
+    - **Appearance:** Solid white (`#FFFFFF`) background with a subtle outer border and padding so diagrams stay legible when visitors switch Material for MkDocs to dark mode.
+- **Embedding in Markdown**: Reference the image with a relative path and descriptive `alt` text:
+
+    ```markdown
+    ![Command Post offline LAN diagram](../../assets/images/icp-offline-lan.drawio.png)
+    ```
+
+- **Preserve Metadata**: Do not run PNG images through lossy compressors or metadata-stripping optimizers, as stripping `tEXt` chunks deletes the embedded editable draw.io diagram.
+
 ### Contributor Best Practices for Binary Assets
 
 - **Privacy & Data Sanitization**: Operational forms and logs must be completely sanitized. Ensure no mission-specific personal identifiable information (PII), lost person details, or sensitive operational logs are committed.

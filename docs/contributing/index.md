@@ -49,6 +49,21 @@ If you prefer not to touch Markdown or Git directly:
 
 ---
 
+## Adding or Updating Diagrams
+
+Diagrams on this site are saved as **editable `.drawio.png` images**. That means each picture carries its own editable diagram file inside it, so anyone can update a chart without starting over—and the site stays fast and reliable even on poor internet connections.
+
+To update an existing diagram or create a new one:
+
+1. **Open the diagram**: Right-click and save any `.drawio.png` image from a guide (or from `docs/assets/images/`), then drag and drop it onto **[app.diagrams.net](https://app.diagrams.net)** (free, works in your browser, no account needed).
+2. **Make your edits**: Update boxes, labels, or arrows as needed. Keep a solid white background with a small margin so the chart stays easy to read in both light and dark mode.
+3. **Save as an editable PNG**: Click **File → Export as → PNG...**, set **Zoom** to **200%**, and make sure **"Include a copy of my diagram"** is checked. Keep the `.drawio.png` ending on the filename (for example, `icp-offline-lan.drawio.png`).
+4. **Share it**: Attach the `.drawio.png` file in your Pull Request or drag-and-drop it into the **[New Resource Submission Form](https://github.com/Bradley-Parker/Canadian-SAR-Technology-Hub/issues/new?template=new-resource.yml)**.
+
+For file naming rules and Markdown link examples, see the **[Technical Architecture & Mechanics](technical-guide.md#diagrams-images-docsassetsimages)** guide.
+
+---
+
 ## Contributor Resources
 - **[Editorial Standards & Core Values](editorial-standards.md)**: Guidelines on tone, vendor neutrality, and field testing.
 - **[Resource Page Template](template.md)**: Copy-paste starting template for new resource pages.

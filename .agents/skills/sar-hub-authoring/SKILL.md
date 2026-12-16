@@ -163,8 +163,14 @@ Aim for **up to 4 tags** per resource (one per core dimension), with an optional
    - `docs/assets/files/geo/` for spatial layers and map templates.
    - `docs/assets/files/forms/` for briefing sheets, ICS forms, and debrief templates.
    - `docs/assets/files/configs/` for radio profiles, app config files, and device backups.
-2. **Never Embed Binary Blobs Directly**: Keep the file standalone so teams can download, update, or link to the asset file independently of the article.
-3. **Format Clean JSON/GeoJSON**: Use 2-space indentation so version diffs are human-readable in git.
+2. **Diagrams & Visuals (`docs/assets/images/`)**:
+   - **Never write ```` ```mermaid ```` code blocks.** Mermaid is disabled in `mkdocs.yml` so the site does not depend on unpinned third-party CDN JavaScript and always works offline or behind agency firewalls.
+   - Save diagrams as **editable `*.drawio.png` files** in `docs/assets/images/` using lowercase, hyphenated filenames (e.g., `icp-offline-lan.drawio.png`).
+   - Always keep the `<mxfile>` XML embedded in the PNG `tEXt` chunk (`mxfile` keyword) so any volunteer can reopen and edit the image in draw.io, export at **2× scale** (`200%`), and use a **solid `#FFFFFF` background** with a subtle border so the diagram stays crisp in both light and dark mode.
+   - Link diagrams using relative paths and clear `alt` text: `![Plain description of diagram](../../assets/images/example.drawio.png)`.
+   - Never run image compressors that strip PNG `tEXt` metadata chunks.
+3. **Never Embed Binary Blobs Directly**: Keep the file standalone so teams can download, update, or link to the asset file independently of the article.
+4. **Format Clean JSON/GeoJSON**: Use 2-space indentation so version diffs are human-readable in git.
 
 ---
 
@@ -172,7 +178,7 @@ Aim for **up to 4 tags** per resource (one per core dimension), with an optional
 
 Every time a new resource is added to the hub, execute all 5 steps:
 
-- [ ] **Step 1: Save the asset files** into `docs/assets/files/<subfolder>/` using lowercase hyphenated names.
+- [ ] **Step 1: Save the asset files and diagrams** into `docs/assets/files/<subfolder>/` (downloadable files) and `docs/assets/images/` (`*.drawio.png` diagrams) using lowercase hyphenated names.
 - [ ] **Step 2: Create the resource page** under `docs/resources/<category>/<resource-slug>.md` using standard frontmatter, strict tagging rules (1–3 tags, no junk/category duplicates), and plain-language anatomy.
 - [ ] **Step 3: Update the Category Directory Index** in `docs/resources/<category>/index.md` by adding a card linking to the new page.
 - [ ] **Step 4: Update Site Navigation** in `mkdocs.yml` under `nav > Resources > <Category>`.
