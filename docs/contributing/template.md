@@ -62,6 +62,7 @@ date_updated: YYYY-MM-DD
 ## How to Use This Resource
 
 <!-- Break workflows into sequential H3 headings. Avoid horizontal tabs so steps are not cut off on mobile devices. -->
+<!-- For diagrams, do NOT use ```mermaid code blocks. Save editable .drawio.png images in docs/assets/images/ (exported at 200% zoom with "Include a copy of my diagram" checked) and link them as: ![Short diagram description](../../assets/images/example.drawio.png) -->
 
 ### Method 1: [Recommended Workflow]
 

@@ -8,7 +8,7 @@ tags:
   - "networking"
   - "command-post"
 maintainer: "Canadian SAR Technology Hub"
-date_updated: 2026-10-20
+date_updated: 2026-12-15
 ---
 
 # GL.iNet Travel Routers for Command Posts
@@ -38,15 +38,7 @@ GL.iNet routers run on **OpenWrt** (an open-source Linux router system) with a s
 
 The first job of your router is to establish an **offline-first local network (LAN)** that works anywhere, even in a deep valley with zero cell reception.
 
-```mermaid
-graph TD
-    Router["<b>GL.iNet Travel Router</b><br/>(Local IP: 192.168.8.1)<br/><i>Offline LAN Mode ($0/mo)</i>"]
-    
-    Laptop1["Planning Laptop<br/>(Wi-Fi)"] --- Router
-    Laptop2["Scribe Laptop<br/>(Wi-Fi)"] --- Router
-    Desktop["Command PC<br/>(Ethernet Port LAN 1)"] --- Router
-    Printer["Shared Laser Printer<br/>(Ethernet Port LAN 2 or Wi-Fi)"] --- Router
-```
+![GL.iNet Travel Router in Offline LAN Mode (192.168.8.1, $0/mo) connecting Planning Laptop and Scribe Laptop via Wi-Fi, Command PC via Ethernet Port LAN 1, and Shared Laser Printer via Ethernet Port LAN 2 or Wi-Fi](../../assets/images/gl-inet-offline-lan.drawio.png)
 
 ### Initial Configuration Steps
 
@@ -80,11 +72,7 @@ If searchers try to connect each of their laptops individually to the building's
 
 With **Repeater Mode**, your GL.iNet router wirelessly joins the firehall's Wi-Fi as an internet source. It then routes that internet through to your existing `CP-WiFi` network.
 
-```mermaid
-graph LR
-    Hall["🏢 Firehall Wi-Fi<br/><i>(Free Internet)</i>"] -. "Wireless Repeater Link" .-> Router["📡 GL.iNet Router"]
-    Router === CP["💻 Command Laptops & 🖨️ Printer<br/><i>(Stay on secure CP-WiFi)</i>"]
-```
+![GL.iNet Repeater Mode: Firehall Wi-Fi connected via Wireless Repeater Link to the GL.iNet Router, keeping Command Laptops and Printer connected on secure CP-WiFi](../../assets/images/gl-inet-repeater-mode.drawio.png)
 
 ### Connecting to a Staging Area Wi-Fi
 
@@ -105,11 +93,7 @@ When staging along a highway or forest service road with cell service, you can b
 
 While you can repeat a phone's personal Wi-Fi hotspot, **USB Tethering** is significantly better for operational use:
 
-```mermaid
-graph LR
-    Cell["📱 Searcher's Phone<br/>(Cellular Data)"] == "USB Cable (Tethering + Power)" ==> Router["📡 GL.iNet Router"]
-    Router === CP["💻 Command Laptops & Devices"]
-```
+![GL.iNet USB Phone Tethering: Searcher's Phone connected via USB Cable (Tethering + Power) to the GL.iNet Router, serving Command Laptops and Devices](../../assets/images/gl-inet-usb-tethering.drawio.png)
 
 ### Why USB Tethering Is Better
 

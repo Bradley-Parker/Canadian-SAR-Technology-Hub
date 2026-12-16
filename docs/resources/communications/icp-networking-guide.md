@@ -10,7 +10,7 @@ tags:
   - "command-post"
   - "internet"
 maintainer: "Canadian SAR Technology Hub"
-date_updated: 2026-10-20
+date_updated: 2026-12-15
 ---
 
 # Command Post Networking & Internet Guide
@@ -25,12 +25,7 @@ This guide outlines a field-tested, budget-friendly approach built by active Can
 
 ## The Four Stages of CP Networking
 
-```mermaid
-graph LR
-    A["1. Local LAN<br/>(Offline-First)<br/>$0/mo"] --> B["2. External Uplink<br/>(Firehall / Cell / Starlink)"]
-    B --> C["3. Data Control<br/>(Metered Mode & Caching)"]
-
-```
+![Command Post networking stages: 1. Local LAN (Offline-First, $0/mo) to 2. External Uplink (Firehall / Cell / Starlink) to 3. Data Control (Metered Mode & Caching)](../../assets/images/icp-networking-stages.drawio.png)
 
 1. **Local Network First**: Make all CP computers, tablets, and printers talk together offline without relying on outside internet.
 2. **Flexible Uplink**: Add outside internet using whatever connection is best on scene (a firehall Wi-Fi, a cell phone hotspot, or satellite).
@@ -52,15 +47,7 @@ When your command laptops and desktop computers are joined to the same local rou
 - **Collaborative Software**: Tools like **SAR Command Assist** or offline CalTopo instances can share data across local screens in real time.
 - **Zero Ongoing Cost**: Once you own a basic router, running a local network costs **$0 per month**.
 
-```mermaid
-graph TD
-    Router["<b>Local CP Router</b><br/>(Provides 'CP-WiFi' & Wired Ports)<br/><i>No Internet Required</i>"]
-    
-    Laptop1["Planning Laptop<br/>(Wi-Fi)"] --- Router
-    Laptop2["Scribe Laptop<br/>(Wi-Fi)"] --- Router
-    Desktop["Command PC<br/>(Ethernet Cable)"] --- Router
-    Printer["Shared Laser Printer<br/>(Ethernet Cable or Wi-Fi)"] --- Router
-```
+![Offline Command Post Local Area Network: Local CP Router providing CP-WiFi and wired Ethernet ports with no internet required, connecting Planning Laptop, Scribe Laptop, Command PC, and Shared Laser Printer](../../assets/images/icp-offline-lan.drawio.png)
 
 ### The "CP-WiFi" Standard
 
@@ -79,25 +66,7 @@ While your team should be fully capable of running an incident offline, having i
 
 In a mobile command post, your internet source changes with every call. A smart setup lets you change your outside connection **without changing a single setting on your laptops or printers**.
 
-```mermaid
-graph TD
-    subgraph Outside World
-        Firehall["Firehall / Hall Wi-Fi"]
-        Cell["Cell Phone Tether / Hotspot"]
-        Starlink["Starlink Satellite Dish"]
-    end
-
-    Router["<b>Command Post Router</b><br/>(Repeater Mode / USB / WAN Port)"]
-    Firehall -. "Wi-Fi Repeater" .-> Router
-    Cell -. "USB Cable or Hotspot" .-> Router
-    Starlink -. "Ethernet Cable" .-> Router
-
-    subgraph Command Post
-        CP_Devices["Laptops, Printers, & Desktops<br/><i>(Always stay connected to CP-WiFi)</i>"]
-    end
-
-    Router === CP_Devices
-```
+![Command Post external uplinks: Firehall Wi-Fi (Wi-Fi Repeater), Cell Phone Tether or Hotspot (USB Cable or Hotspot), or Starlink Satellite Dish (Ethernet Cable) feeding the Command Post Router, which serves all Command Post laptops, printers, and desktops on CP-WiFi](../../assets/images/icp-external-uplinks.drawio.png)
 
 ### The Three Best Uplink Methods
 
